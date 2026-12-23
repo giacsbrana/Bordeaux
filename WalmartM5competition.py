@@ -233,7 +233,7 @@ for good in range(30490):
   while y[a]==0:a+=1 
   y=y[a:]
   method1=ARMAGARCH(y,steps); 
-  method2=ARMAGARCHz(y,steps); 
+  method2=SARMA(y,steps); 
   err1=[act[g]-method1['mean'][g] for g in  range(len(method1['mean']))]
   err2=[act[g]-method2['mean'][g] for g in  range(len(method2['mean']))]
   SPL1+=[spl(y,act,method1,steps)*w];SPL2+=[spl(y,act,method2,steps)*w]
